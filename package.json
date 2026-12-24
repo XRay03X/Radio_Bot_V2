@@ -1,0 +1,21 @@
+{
+  "name": "pibox-radio-bot",
+  "version": "1.0.0",
+  "private": true,
+  "description": "PIBOX Discord radio bot using Discord.js slash commands",
+  "main": "bot.js",
+  "scripts": {
+    "start": "node bot.js"
+  },
+  "engines": {
+    "node": ">=20.18.0"
+  },
+  "dependencies": {
+    "@discordjs/opus": "^0.10.0",
+    "@discordjs/voice": "^0.19.0",
+    "discord.js": "^14.25.1",
+    "dotenv": "^16.6.1",
+    "luxon": "^3.7.2",
+    "node-cron": "^4.2.1"
+  }
+}
