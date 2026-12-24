@@ -51,8 +51,8 @@ Hallgasd kedvenc online rádióadóidat közvetlenül a Discord hangcsatornáin!
 ### 1. Repository klónozása
 
 ```bash
-git clone https://github.com/FELHASZNALONEV/pibox-radio-bot.git
-cd pibox-radio-bot
+git clone https://github.com/XRay03X/Radio_Bot_V2.git
+cd Radio_Bot_V2
 ```
 
 ### 2. Környezeti változók beállítása
